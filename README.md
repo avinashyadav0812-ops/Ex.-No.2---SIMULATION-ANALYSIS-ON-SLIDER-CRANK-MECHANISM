@@ -1,6 +1,6 @@
-# Ex. No.  - SIMULATION ANALYSIS ON SLIDER CRANK MECHANISM
+# Ex. No.2  - SIMULATION ANALYSIS ON SLIDER CRANK MECHANISM
 
-## DATE: 
+## DATE: 06.12.2026
 
 ## AIM:
 ###   To determine & simulate the displacement & velocity analysis for the given slider crank mechanism. 
@@ -17,11 +17,15 @@
 ###   ●	Geometry instruments.
 
 ## PROCEDURE:
-###  Configuration diagram
-###  Assume scale 1:10
-###  1. Draw a horizontal line and locate C 
-###  2. At C, draw CB of length 20 mm inclined at 1200 
-###  3. With B as centre, BA 60mm, draw an arc to cut the horizontal at A. Join BA to complete the configuration diagram 
+### **Configuration Diagram – Construction Procedure**
+
+###    1. Select a scale of 1:10 and draw a horizontal reference line. Mark the point C on the line.
+
+###    2. From point C, construct an inclined line CB of 20 mm length at an angle of 120°.
+
+###    3. Taking B as the centre and using a radius of 60 mm, draw an arc that intersects the horizontal line at point A.
+
+###    4. Finally, connect points B and A with a straight line to complete the configuration diagram.
 
 ![image](https://github.com/Sellakumar1987/Ex.-No.2---SIMULATION-ANALYSIS-ON-SLIDER-CRANK-MECHANISM/assets/113594316/0e905314-0fc5-4e13-a513-67c95aced702)
 
@@ -46,8 +50,8 @@
 ## Output
 
 
-### Name:
-### Register Number: 
+### Name: Avinash S
+### Register Number: 26016500
 
 ## RESULT:
 ### Thus the displacement & velocity analysis for the given four bar chain mechanism is simulated.
