@@ -2,11 +2,6 @@
 
 ## DATE: 06.12.2026
 
-### EX. NO. – SIMULATION AND ANALYSIS OF SLIDER CRANK MECHANISM
-
-### DATE:
-30-11-2026
-
 ### AIM:
 To perform the simulation and analyse the displacement and velocity of the given slider crank mechanism using Virtual Labs software.
 
